@@ -2,7 +2,7 @@
  * @package Content Aware Sidebars
  */
 jQuery(document).ready(function($) {
-
+        
         handleAllCheckbox("post_types","posttype");
         handleAllCheckbox("taxonomies","taxonomy");
         handleAllCheckbox("authors","list");
@@ -32,7 +32,8 @@ jQuery(document).ready(function($) {
         
         /**
          *
-         * The state of a "Show with All" checkbox will control the accessibility of the respective checkboxes for specific entities
+         * The state of a "Show with All" checkbox will control the
+         * accessibility of the respective checkboxes for specific entities
          * If state is checked, they will be disabled
          *
          */
@@ -68,16 +69,21 @@ jQuery(document).ready(function($) {
         
         /**
          *
-         * The value of Handle selection will control the accessibility of the host sidebar selection
+         * The value of Handle selection will control the
+         * accessibility of the host sidebar selection
          * If Handling is manual, selection of host sidebar will be disabled
          *
          */
         function endisableHostSidebars(select) {
                 var name = "select[name='host']";
-                if(select.val() == 2)
+                if(select.val() == 2) {
+                        $(name).hide();
                         $(name).attr("disabled", true);
-                else
+                        
+                } else {
+                        $(name).show();
                         $(name).removeAttr("disabled");
+                }
         }
         
 });
