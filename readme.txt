@@ -1,314 +1,203 @@
-=== Plugin Name ===
-Contributors: intoxstudio
-Donate link: https://www.paypal.com/cgi-bin/webscr?cmd=_donations&business=KPZHE6A72LEN4&lc=US&item_name=WordPress%20Plugin%3a%20Content%20Aware%20Sidebars&currency_code=USD&bn=PP%2dDonationsBF%3abtn_donateCC_LG%2egif%3aNonHosted
-Tags: sidebar, widget area, content aware, context aware, seo, dynamic, flexible, modular, bbpress, buddypress, qtranslate, polylang, transposh, wpml
-Requires at least: 3.1
-Tested up to: 3.6
-Stable tag: 1.3.2
-License: GPL2
+=== Content Aware Sidebars - Fastest Widget Area Plugin ===
+Contributors: intoxstudio, devinstitute, freemius
+Donate link: #
+Tags: custom sidebars, sidebar, classic widgets, widget, bbpress
+Requires at least: 5.8
+Requires PHP: 7.4
+Tested up to: 7.1
+Stable tag: 3.21.4
+License: GPLv3
 
-Create and display sidebars according to the content being viewed.
+Display new sidebars on any post, page, category etc. Works with Classic Widgets, Block Widgets, and all themes!
 
 == Description ==
 
-Manage an infinite number of sidebars. Make your WordPress site even more dynamic and boost SEO by controlling what content the sidebars should be displayed with. Creating flexible, dynamic sidebars has never been easier, and no code is needed at all as everything is easily done in the administration panel.
-No extra database tables or table columns will be added.
+###Content Aware Sidebars is the #1 WordPress Sidebar Plugin
 
-= Features =
+You can optimize conversion rates, boost on-site SEO, upsell products, and much more by displaying different widget areas on different conditions.
 
-* Easy-to-use sidebar manager
-* Display sidebars with all or specific:
-	* Singulars - e.g. some posts or pages
-	* (Custom) Post Types
-	* Singulars with given (custom) taxonomies or taxonomy terms
-	* Singulars by a given author
-	* Page Templates
-	* Post Type Archives
-	* Author Archives
-	* (Custom) Taxonomy Archives or Taxonomy Term Archives
-	* Search results
-	* 404 Page
-	* Front Page
-	* bbPress User Profiles
-	* BuddyPress Member Pages
-	* Languages (qTranslate, Polylang, Transposh, WPML) 
-	* **Any combination of the above**
-* Merge new sidebars with others, replace others or simply add them to your theme manually with a template tag
-* Create complex content with nested sidebars
-* Private sidebars only for members
-* Schedule sidebars for later publishing
+Create tailored widget areas in seconds. No widget logic coding required.
 
-= Builtin Plugin Support =
+###Show or Hide Widgets on Any Page (Yes, any)
 
-* bbPress (v2.0.2+)
-* BuddyPress (v1.6.2+)
-* qTranslate (v2.5.29+)
-* Polylang (v0.9.6+)
-* Transposh Translation Filter (v0.8.2+)
-* WPML Multilingual Blog/CMS (v2.4.3+)
+**Replace your theme sidebars on different conditions**, or insert widget areas with shortcodes. The following Display Conditions are available out of the box:
 
-= Translations =
+* Posts, Pages & Custom Post Types
+* Content with Tags, Categories, or Custom Taxonomies
+* Content written by select Authors
+* Page Templates
+* Blog Page & Post Type Archives
+* Author Archives
+* Taxonomy Archives
+* Front Page, Search Results, 404 Not Found Page
+* bbPress Profiles, Forums & Topics
+* BuddyPress Profile Sections
+* Languages (Polylang, qTranslate X, TranslatePress, Transposh, Weglot, WPML)
+* Pods Pages
 
-* Danish (da_DK): [Joachim Jensen](http://www.intox.dk/)
-* Italian (it_IT): [Luciano Del Fico](http://www.myweb2.it/)
-* Lithuanian (lt_LT): [Vincent G](http://host1free.com/)
-* Slovak (sk_SK): [Branco](http://webhostinggeeks.com/)
+> **You can even combine conditions in any way you like! E.g. target all posts in a select category and written by a specific author.**
 
-If you have translated the plugin into your language or updated an existing translation, please send the .po and .mo files to jv[at]intox.dk.
-Download the latest [.pot file](http://plugins.svn.wordpress.org/content-aware-sidebars/trunk/lang/content-aware-sidebars.pot) or the [.po file in your language](http://plugins.svn.wordpress.org/content-aware-sidebars/trunk/lang/).
+###Add Unlimited Sidebars & Widget Areas
 
-= Contact =
+Create a post sidebar, a page sidebar, a category sidebar, or any custom sidebar you need - no coding required. **CAS will never slow down your site**, even if you create a lot of custom sidebars and conditions. 
 
-www.intox.dk
+> **Sidebars - Quick Select&copy; lets you add or select widget areas directly when editing a post or page.**
+
+###Schedule & Disable Custom Sidebars
+
+In the All-in-one Sidebar Manager you **just pick a start and end date** for when widget areas should be displayed, and CAS will take care of the rest.
+
+> **1-Click Sidebar Activation&copy; lets you activate or deactivate widget areas instantly.**
+
+###The Most User-friendly Widget Manager
+
+When adding new widgets to sidebars, **Live Search will find widgets instantly**, and the smart split-screen makes it a joy to manage a lot of widgets and sidebars.
+
+> **The Enhanced Widget Manager adds the signature turquoise line to easily identify custom sidebars.**
+
+###Sidebar Plugin Integrations & Support
+
+**CAS autodetects Custom Post Types and Taxonomies** created by any plugin or theme. Built-in support for some of the most popular WordPress plugins means that you e.g. can create WooCommerce sidebars for select products or BuddyPress sidebars for your members.
+
+* [bbPress](https://dev.institute/wordpress-sidebars/bbpress/?utm_source=readme&utm_medium=referral&utm_content=integration&utm_campaign=cas)
+* [BuddyPress / BuddyBoss](https://dev.institute/wordpress-sidebars/buddypress/?utm_source=readme&utm_medium=referral&utm_content=integration&utm_campaign=cas)
+* [Easy Digital Downloads](https://dev.institute/wordpress-sidebars/easy-digital-downloads/?utm_source=readme&utm_medium=referral&utm_content=integration&utm_campaign=cas)
+* [qTranslate X](https://dev.institute/wordpress-sidebars/multilingual-plugins/?utm_source=readme&utm_medium=referral&utm_content=integration&utm_campaign=cas)
+* [Pods](https://dev.institute/wordpress-sidebars/pods/?utm_source=readme&utm_medium=referral&utm_content=integration&utm_campaign=cas)
+* [Polylang](https://dev.institute/wordpress-sidebars/multilingual-plugins/?utm_source=readme&utm_medium=referral&utm_content=integration&utm_campaign=cas)
+* [TranslatePress](https://dev.institute/wordpress-sidebars/multilingual-plugins/?utm_source=readme&utm_medium=referral&utm_content=integration&utm_campaign=cas)
+* [Transposh Translation Filter](https://dev.institute/wordpress-sidebars/multilingual-plugins/?utm_source=readme&utm_medium=referral&utm_content=integration&utm_campaign=cas)
+* [WooCommerce](https://dev.institute/wordpress-sidebars/woocommerce/?utm_source=readme&utm_medium=referral&utm_content=integration&utm_campaign=cas)
+* [Weglot](https://dev.institute/wordpress-sidebars/multilingual-plugins/?utm_source=readme&utm_medium=referral&utm_content=integration&utm_campaign=cas)
+* [WPML](https://dev.institute/wordpress-sidebars/multilingual-plugins/?utm_source=readme&utm_medium=referral&utm_content=integration&utm_campaign=cas)
+
+###Customize Your Widget Areas Your Way
+
+Without writing any code, you can **modify the HTML and CSS classes** of widget areas, widgets, and widget titles. You get full control over the look and feel of your sidebars and widget areas, no matter what theme you use.
+
+> **Sidebar Visibility lets you elegantly hide any widget area for logged-out users.**
+
+###Complete control over your WordPress widget areas
+
+**[Upgrade to Content Aware Sidebars Pro](https://dev.institute/wordpress-sidebars/?utm_source=readme&utm_medium=referral&utm_content=title&utm_campaign=cas)** and get these additional powerful features:
+
+* **Totem - Smart Floating Button**
+Like the button you may have seen by Intercom or Helpscout, only this is for all your widgets
+* **Sticky Sidebars & Widget Areas**
+Make any sidebar or widget area sticky without hurting site performance. No jQuery and no bloat
+* **Widget Areas after Paragraphs**
+Display a widget area after a specific number or percentage of paragraphs in your content
+* **Even More Display Conditions**
+    * Advanced Custom Fields data
+    * Meta Box data
+    * URLs + wildcards
+    * Referrer URLs
+    * Date Archives & Content by publish date
+    * BuddyPress Groups
+    * Random
+* **Widget Area Designer**
+Add responsive widget columns and edit colors, backgrounds, paddings, etc.
+* **Widget Areas in Theme Hooks**
+Intelligently infuse new widget areas into your theme without coding
+* **Automatic Widgets Backup**
+Easily restore any changed or deleted widgets
+* **Widget Cleaner**
+Save memory and remove clutter by disabling and removing unused widgets
+* **Extended User Visibility**
+Show or hide widget areas for User Roles, BuddyPress Groups, and more
+* **Time & Weekday Schedule**
+Display widget areas only in select time ranges on given days
+* **Container Widget**
+Turn widget areas into reusable blocks and show the same widgets in different places
+* **Duplicate Widget Areas**
+A real time-saver when adding new similar widget areas
+* [and so much more...](https://dev.institute/wordpress-sidebars/pricing/?utm_source=readme&utm_medium=referral&utm_content=more&utm_campaign=cas)
+
+Upgrade at anytime instantly and securely from your website's Admin Dashboard.
+
+###More Information
+
+* [Documentation](https://dev.institute/docs/content-aware-sidebars/?utm_source=readme&utm_medium=referral&utm_content=info&utm_campaign=cas)
+* [GitHub](https://github.com/intoxstudio/content-aware-sidebars)
+* [Twitter](https://twitter.com/intoxstudio)
 
 == Installation ==
 
-1. Upload the full plugin directory to your `/wp-content/plugins/` directory or install the plugin through `Plugins` in the administration 
-1. Activate the plugin through `Plugins` in the administration
-1. Have fun creating your first sidebar
-1. Optional: Insert `<?php display_ca_sidebar( $args ); ?>` in a template if you have a special spot for the new, manual handled, sidebars.
+* [See installation guide & requirements](https://dev.institute/docs/content-aware-sidebars/getting-started/installation/)
+* [How to get started](https://dev.institute/docs/content-aware-sidebars/getting-started/?utm_source=readme&utm_medium=referral&utm_content=install&utm_campaign=cas)
 
 == Frequently Asked Questions ==
 
-If you have any questions not answered here, head to the [Support Forum](http://wordpress.org/tags/content-aware-sidebars?forum_id=10) or [contact me directly](http://www.intox.dk/kontakt/).
+= Do I need to know widget logic PHP code? =
 
-= Will Content Aware Sidebars work with my theme? =
+Of course not!
 
-Yes.
+CAS is praised by users for its unparalleled sidebar and widget visibility options. It's the only plugin that allows you to display widget areas on literally any condition without any code.
 
-If the theme supports dynamic widget areas/sidebars, new sidebars can be created to replace or merge with those.
-If not, it is still possible to create sidebars and then use the function `display_ca_sidebar()` in the theme.
+= Will this sidebar plugin work with my theme? =
 
-= Will Content Aware Sidebars work with my plugin? =
+Yes!
 
-Most likely.
+If your theme already has WordPress sidebars and widget areas, you can create new custom sidebars to replace, merge with or hide those on certain conditions.
 
-If the plugin uses public Custom Post Types or Custom Taxonomies, these will automatically be supported. Additionally, Content Aware Sidebars uses modules with WordPress Hooks that you can control and features builtin support for some of the most popular plugins in the WordPress Repository.
+You can also display custom sidebars using the sidebar shortcode [ca-sidebar id=""] anywhere in your content.
 
-= My new sidebar is not displayed where I expect it to? =
+If your theme has a built-in sidebar generator, it is recommended to disable it and/or only use CAS for maximum speed and compatibility.
+= Can I really display sidebars and widget areas on any page? =
 
-All content rules are dependent of each other (when they collide), which makes it possible to create extremely focused rules for where to display a sidebar; e.g. with posts written by a given author and with a given category.
-However, this also means that it currently is not possible to create a single sidebar that should be displayed with posts by a given author or posts with a given category.
+Yes!
 
-Note the exposure setting as it determines whether the selected rules apply to archives, singulars or both.
+In the Sidebar Editor, you can select where, when and to whom your sidebar should be displayed. Create a sidebar for each page, a sidebar for posts in a category, or any sidebar you need, all in a user-friendly UI.
 
-= How do I use display_ca_sidebar( $args )? =
+You can also select sidebars directly when you're editing a post or page.
 
-This function is optional and handles all sidebars that are set to be handled manually. It can be inserted anywhere on your site in any quantity, either as it is, or with the following parameters:
+[Click here to read more about Display Conditions](https://dev.institute/docs/content-aware-sidebars/getting-started/display-sidebar-simple/?utm_source=readme&utm_medium=referral&utm_content=faq&utm_campaign=cas).
 
-`$args = array(
-'include' => '',
-'before' => '<div id="sidebar" class="widget-area"><ul class="xoxo">',
-'after' => '</ul></div>'
-);`
+= Will CAS work with block-based Widgets? =
 
+Yes!
 
-If ID's of specific sidebars are passed to `include`, the function will only handle these. The visuals of the content aware sidebars can be modified by passing `before` and `after`.
-The function accepts URL-style strings as parameters too, like the standard WordPress Template Tags.
+If you prefer to manage widgets in the traditional way, you can use [Classic Widgets](https://wordpress.org/plugins/classic-widgets/) which CAS also supports.
+
+Moreover, the Pro version makes it possible to infuse widget areas into theme hooks, as well as insert areas between content paragraphs.
+
+= Will this plugin work with page builders? =
+
+Yes!
+
+Many users already compliment CAS with popular page builder plugins such as Elementor, SiteOrigin Page Builder, Beaver Builder, and Visual Composer.
+
+= How can I report security bugs? =
+
+You can report security bugs through the Patchstack Vulnerability Disclosure Program. The Patchstack team help validate, triage and handle any security vulnerabilities. [Report a security vulnerability.](https://patchstack.com/database/vdp/content-aware-sidebars)
+
+= I have other questions, can you help? =
+
+Of course! Check out the links below:
+
+* [Getting Started with CAS](https://dev.institute/docs/content-aware-sidebars/getting-started/?utm_source=readme&utm_medium=referral&utm_content=faq&utm_campaign=cas)
+* [Documentation & FAQ](https://dev.institute/docs/content-aware-sidebars/?utm_source=readme&utm_medium=referral&utm_content=faq&utm_campaign=cas)
+* [Support Forums](https://wordpress.org/support/plugin/content-aware-sidebars)
 
 == Screenshots ==
 
-1. Add a new Content Aware Sidebar to be displayed with all Posts that contains Very Categorized. It replaces `Main Sidebar`
-2. Simple overview of all created Content Aware Sidebars
-3. Add widgets to the newly added sidebar
-4. Viewing front page of site. `Main Sidebar` is displayed
-5. Viewing a Post that contains Very Categorized. `Very Categorized Posts` sidebar has replaced `Main Sidebar`
-
-== Changelog ==
-
-= 1.3.2 =
-
-* Added: items found in search now added to list directly on select
-* Fixed: some terms found by search could not be saved
-* Fixed: widget locations are saved again for each theme
-
-= 1.3.1 =
-
-* Added: authors and bbpress user profiles now searchable on edit page
-* Added: items found in search on edit page are prepended and checked by default
-* Added: updated edit page gui
-* Added: search field only visible when quantity is above 20
-* Fixed: select all checkbox will now disable all input in container
-* Fixed: host sidebar could sometimes not be found in sidebar list
-
-= 1.3 =
-
-* Added: post type posts and taxonomy terms now searchable on edit page
-* Added: sidebar handle and host shown on widgets page
-* Added: slovak translation
-* Fixed: sidebar meta boxes more robust to external modifications
-* Fixed: admin column headers more robust to external modifications
-* Fixed: sidebar menu now always hidden for users without right cap
-* Fixed: code optimization and refactor for performance
-* Removed: support for sidebar excerpt
-
-= 1.2 =
-
-* Added: polylang support
-* Added: buddypress support
-* Added: managing sidebars now requires edit_theme_options cap
-* Added: bbpress user profile has own rules instead of author rules
-* Added: filter for content recognition
-* Added: auto-select new children of selected taxonomy or post type ancestor
-
-= 1.1.2 =
-
-* Added: wordpress 3.5 compatibility 
-* Fixed: slight css changes on edit screen
-* Fixed: "show with all" checkbox toggles other checkboxes correctly
-
-= 1.1.1 =
-
-* Fixed: slight css changes on edit screen
-* Fixed: tick.png included
-* Fixed: taxonomy terms could influence each other in rare cases
-* Fixed: taxonomy wide rules for taxonomy archives
-* Fixed: cache caused db update module to skip 1.1 update if going from 0
-
-= 1.1 =
-
-* Added: improved gui on edit screen including content accordion 
-* Added: bbpress forum-topic dependency
-* Added: sidebars hidden on password protected content
-* Added: relevant usermeta cleared on plugin deletion
-* Fixed: performance gain by dropping serialized metadata
-* Fixed: database data update module revised
-* Fixed: css class in posts and terms walker
-* Fixed: limit of max 200 of each content type on edit screen (temp)
-* Fixed: style and scripts loaded properly
-* Removed: individual content meta boxes on edit screen
-
-= 1.0 =
-
-* Added: plugin rewritten to flexible modular system
-* Added: builtin support for bbpress, qtranslate, transposh, wpml
-* Added: lithuanian translation
-* Fixed: all present rules now dependent of each other
-* Fixed: sidebar update messages
-* Fixed: specific hooks now not sitewide
-* Fixed: better use of meta cache
-* Fixed: dir structure
-* Fixed: unexpected output notice on plugin activation
-
-= 0.8.3 =
-
-* Added: danish and italian translation
-* Fixed: sidebar query might be larger than max_join_size
-* Fixed: row content in admin overview would be loaded with post types with matching keys
-
-= 0.8.2 =
-
-* Fixed: new rules caused issues with post types with taxonomies
-
-= 0.8.1 =
-
-* Fixed: several checks for proper widget and sidebar removal
-
-= 0.8 =
-
-* Added: some rules are dependent of each other if present
-* Added: widgets in removed sidebars will be removed too
-* Added: database data update module
-* Added: rewrite rules flushed on plugin deactivation
-* Added: data will be removed when plugin is uninstalled
-* Added: icon-32 is back
-* Added: message if a host is not available in sidebar overview
-* Fixed: prefixed data
-* Fixed: data hidden from custom fields
-* Fixed: manage widgets link removed from trashed sidebars
-* Fixed: view sidebar link removed in wp3.1.x
-* Fixed: all custom taxonomies could not be removed again when assigned to sidebar
-* Fixed: altered options meta box on edit screen
-* Fixed: check if host of sidebar exists before handling it
-
-= 0.7 =
-
-* Added: sidebars will be displayed even if empty (i.e. hidden)
-* Added: author rules on singulars and archives
-* Added: page template rules
-* Added: javascript handling for disabling/enabling specific input on editor page
-* Fixed: minor tweak for full compatibility with wp3.3
-* Fixed: function for meta boxes is called only on editor page
-* Fixed: proper column sorting in administration
-* Fixed: specific post type label not supported in wp3.1.x
-* Fixed: type (array) not supported as post_status in get_posts() in wp3.1.x
-* Fixed: code cleanup
-
-= 0.6.3 =
-
-* Added: scheduled and private singulars are selectable in sidebar editor
-* Added: combined cache for manual and automatically handled sidebars
-* Added: display_ca_sidebar accepts specific ids to be included
-* Fixed: only a limited amount of sidebars were present in widgets area
-* Fixed: better caching in sidebar editor
-* Fixed: page list in sidebar editor could behave incorrectly if some pages were static
-
-= 0.6.2 =
-
-* Fixed: array_flip triggered type mismatch errors in some cases
-
-= 0.6.1 =
-
-* Fixed: an image caused headers already sent error
-
-= 0.6 =
-
-* Added: sidebars can be set with specific singulars
-* Added: sidebars can be set with specific post formats
-* Added: updated gui
-* Fixed: draft sidebars save meta
-
-= 0.5 =
-
-* Added: search, 404, front page rules now supported
-* Fixed: custom tax and terms are now supported properly (again)
-
-= 0.4 =
-
-* Added: post type archives, taxonomy archives and taxonomy terms archives now supported
-* Added: taxonomy rules
-* Added: removable donation button
-* Fixed: faster!
-
-= 0.3 =
-
-* Added: sidebars can now be private
-* Fixed: taxonomy terms are now supported by template function
-* Fixed: faster rule recognition and handling
-* Fixed: custom taxonomies are now supported properly
-* Fixed: error if several sidebars had taxonomy terms rules
-
-= 0.2 =
-
-* Added: taxonomy terms rules
-* Added: optional description for sidebars
-* Added: display_ca_sidebar also accepts URL-style string as parameter
-* Fixed: saving meta now only kicks in with sidebar types
-* Fixed: archives are not singulars and will not be treated like them
-
-= 0.1 =
-
-* First stable release
+1. Easily create custom sidebars and display them on any content
+1. See your widget areas at a glance in the easy Sidebar Manager
+1. Filter widgets and sidebars in the Enhanced Widget Manager
 
 == Upgrade Notice ==
 
-= 1.1 =
+== Changelog ==
 
-* Content Aware Sidebar data in your database will be updated automatically. Remember to backup this data before updating the plugin.
+[Follow development and see all changes on GitHub](https://github.com/intoxstudio/content-aware-sidebars)
 
-= 0.8 =
+####Highlights
 
-* Content Aware Sidebar data in your database will be updated automatically. Remember to backup this data before updating the plugin.
+= 3.21.4 =
 
-= 0.5 =
+* [new] wordpress 7.1 support
+* [new] minimum wordpress version 5.8
+* [new] minimum php version 7.4
+* [updated] freemius sdk
 
-* Note that the plugin now requires at least WordPress 3.1 because of post type archives.
-
-= 0.4 =
-
-* All current custom sidebars have to be updated after plugin upgrade due to the new archive rules
-
-= 0.1 =
-
-* Hello World
- 
+See changelog.txt for previous changes.
